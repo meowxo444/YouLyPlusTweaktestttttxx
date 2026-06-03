@@ -1,0 +1,9 @@
+Package: com.youlyplus.tidal
+Name: YouLy+ for TIDAL
+Version: 10.0.0
+Architecture: iphoneos-arm
+Description: Lyrics integration for TIDAL iOS — native-first approach. v10.0: Fully aligned with YouLy+ Web Userscript v4.3.0 APIs. Updated LyricsPlus mirrors (binimum.org, Vercel, Workers), proper /v2/lyrics/get endpoint with source ordering, Radiant/Atomix /rl-api with auth, LRCLIB fallback, catalog search, stripped title retry, translation/romanization via Google Translate, dual-strategy button (native trigger + custom pill), MediaController/PlayQueueManager hooks, setHidden:/setAlpha: button protection.
+Maintainer: YouLy+
+Author: YouLy+
+Section: Tweaks
+Depends: mobilesubstrate
